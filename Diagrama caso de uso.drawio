@@ -1,0 +1,197 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1">
+  <diagram name="Página-1" id="8zpmuNCCEslAbdaALcW_">
+    <mxGraphModel dx="1920" dy="666" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tA_ilIS2oZNtGwOaRJsz-4" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="640" width="640" x="-413" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="VraGmIlgUjduvfZ40t9c-3" edge="1" parent="1" source="MLB6voH0iKMMfyHiUAjP-6" style="endArrow=classic;html=1;rounded=0;exitX=0.843;exitY=0.243;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.001;entryY=0.631;entryDx=0;entryDy=0;entryPerimeter=0;" target="VraGmIlgUjduvfZ40t9c-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-480" y="430" as="sourcePoint" />
+            <mxPoint x="-430" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="140" x="-340" y="313.38" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-3" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=8;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Iniciar Sesion&lt;/font&gt;&lt;/span&gt;&lt;/h1&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font&gt;El cliente inicia sesion en el sistema,&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font&gt;escribiendo los datos que hayan sido agregados al sistema, ya sea su correo electronico o su numero de telefono.&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="85" width="140" x="-340" y="305.38" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-9" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.9;exitY=0.771;exitDx=0;exitDy=0;exitPerimeter=0;" target="LO2I4GodhUxIEkyK0f0r-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-484.15999999999997" y="457.9999999999999" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-10" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.7;exitY=0.9;exitDx=0;exitDy=0;exitPerimeter=0;" target="LO2I4GodhUxIEkyK0f0r-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-479" y="464" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-11" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="LO2I4GodhUxIEkyK0f0r-13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-475" y="477.0967741935484" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Usuario" vertex="1">
+          <mxGeometry height="30" width="70" x="-530" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="140" x="-340" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-10" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=8;verticalAlign=bottom;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Revisar Catalogo&lt;/font&gt;&lt;/span&gt;&lt;/h1&gt;&lt;div&gt;&lt;font&gt;Permite revisar el catalogo de autos, y asean calificados como nuevos o usados, mostrando calificaciones de otros usuarios para comprobar si el vendedor es confiable.&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="140" x="-340" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="130" width="140" x="-340" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-13" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;verticalAlign=middle;align=left;spacingTop=-6;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Carrito&lt;/font&gt;&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;font-size: 8px;&quot;&gt;Una vez seleccionado el vehiculo de su preferencia, sera transferido a analisis de documentos, donde se confirmara los datos del cielnte, junto al metodo de pago que haya agregado al sistema.&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="-340" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-14" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="" vertex="1">
+          <mxGeometry height="30" width="190" x="-360" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="tA_ilIS2oZNtGwOaRJsz-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;u style=&quot;&quot;&gt;&lt;i&gt;CARHUB: Diagrama Caso de Uso&lt;/i&gt;&lt;/u&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="-340" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="120" width="140" x="-340" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-19" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;verticalAlign=middle;spacing=2;spacingTop=-54;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Tramite&lt;/font&gt;&lt;/span&gt;&lt;/h1&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;&lt;font style=&quot;&quot;&gt;Luego de confirmar la&lt;/font&gt;&lt;font style=&quot;&quot;&gt;&amp;nbsp;&lt;/font&gt;&lt;font style=&quot;&quot;&gt;compra del vehiculo, se realiza la verificacion de la tarjeta y del monto necesario para realizar la transaccion, a la vez de que se corrobora de que el cliente tenga una licencia registrada y al dia.&lt;/font&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="140" x="-340" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-31" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="LO2I4GodhUxIEkyK0f0r-29">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="389.9899999999998" y="657.2955858846674" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-1" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="LO2I4GodhUxIEkyK0f0r-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="540" />
+            </Array>
+            <mxPoint x="389.9899999999998" y="635.1559423731992" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Sistema&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="389.99" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-8" edge="1" parent="1" source="MLB6voH0iKMMfyHiUAjP-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitX=0.073;exitY=0.353;exitDx=0;exitDy=0;exitPerimeter=0;" target="WXhCJSQ9kD8WloLnFXeL-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400.05837999999994" y="482.3924999999998" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-14" edge="1" parent="1" source="MLB6voH0iKMMfyHiUAjP-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;labelBackgroundColor=light-dark(#FFFF32,#000000);edgeStyle=orthogonalEdgeStyle;" target="LO2I4GodhUxIEkyK0f0r-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="470" />
+              <mxPoint x="500" y="870" />
+              <mxPoint x="-120" y="870" />
+              <mxPoint x="-120" y="720" />
+            </Array>
+            <mxPoint x="441.59806000000026" y="490.22249999999997" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Dueño Concesionaria&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="389.99" y="504.38" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="146" x="30" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-29" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;spacingTop=-18;fontSize=8;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Evaluacion de precios&lt;/font&gt;&lt;/h1&gt;&lt;p&gt;El sistema se encarga de evaluar los vehiculos que esten a la venta, analizando las fotos y la descripcion del auto, estimando un precio fijo como sugerencia.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="70" width="146" x="30" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Administracion&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="389.99" y="341" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="110" width="150" x="30" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-7" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=8;spacingTop=-30;spacingBottom=0;verticalAlign=top;spacing=2;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;Licencia de Vehiculos&lt;/span&gt;&lt;/h1&gt;&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 8px; font-weight: normal;&quot;&gt;El dueño de la concesionaria debe de encargarse de mantener el dia el pago de las licencias de los vehiculos que sean agregados al catalogo del sitio web.&lt;/span&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="100" width="150" x="30" y="404.38" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-12" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.007;entryY=0.396;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.02;exitY=0.93;exitDx=0;exitDy=0;exitPerimeter=0;" target="LO2I4GodhUxIEkyK0f0r-19">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-477.79999999999984" y="485.5999999999999" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="150" x="30" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="LO2I4GodhUxIEkyK0f0r-33" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=8;spacingTop=6;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Seguridad&lt;/font&gt;&lt;/h1&gt;&lt;p&gt;La administracion debe de asegurarse de que los datos de los usuarios se preserve de manera correcta, con el fin de establecer un ambiente seguro para todo aquel que ingrese al sitio web.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="92.5" width="150" x="30" y="567.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-19" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.999;entryY=0.602;entryDx=0;entryDy=0;entryPerimeter=0;" target="LO2I4GodhUxIEkyK0f0r-33">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="389.9899999999998" y="642.2747147497294" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="150" width="170" x="20" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-21" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;spacingTop=-45;spacingBottom=0;verticalAlign=top;fontSize=8;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Sistema de Denuncias&lt;/font&gt;&lt;/span&gt;&lt;/h1&gt;&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-weight: normal;&quot;&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;Si algun usuario tiene alguna queja o situacion con x persona u vehiculo en oferta, estara la opcion de denunciar al vendedor o la publicacion en si para evitar que mas personas caigan en engaños generados por otras personas.&lt;/font&gt;&lt;/span&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="109" width="160" x="25" y="262" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-22" edge="1" parent="1" source="MLB6voH0iKMMfyHiUAjP-7" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.003;entryY=0.195;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.303;exitY=0.49;exitDx=0;exitDy=0;exitPerimeter=0;" target="WXhCJSQ9kD8WloLnFXeL-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="402.22800000000007" y="315.44000000000005" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="100" width="170" x="-180" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-24" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Reporte General&lt;/font&gt;&lt;/span&gt;&lt;/h1&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;Se hace un analisis completo a las ventas en general, analizando que vehiculos fueron mas vendidos, el registro de cuanto ha ganado la concesionaria, entre otros detalles.&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="170" x="-179" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-25" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1.005;entryY=0.61;entryDx=0;entryDy=0;entryPerimeter=0;" target="WXhCJSQ9kD8WloLnFXeL-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="560" />
+            </Array>
+            <mxPoint x="100" y="540" as="sourcePoint" />
+            <mxPoint x="50" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WXhCJSQ9kD8WloLnFXeL-27" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.089;entryY=0.753;entryDx=0;entryDy=0;entryPerimeter=0;" target="MLB6voH0iKMMfyHiUAjP-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="560" as="sourcePoint" />
+            <mxPoint x="398.2388000000001" y="495.1162499999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MeOr1I8ic10MWJY4PjLR-1" edge="1" parent="1" source="MLB6voH0iKMMfyHiUAjP-6" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=0.79;exitY=0.417;exitDx=0;exitDy=0;exitPerimeter=0;" target="WXhCJSQ9kD8WloLnFXeL-20" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-410" y="430" />
+              <mxPoint x="-350" y="410" />
+              <mxPoint x="-280" y="410" />
+              <mxPoint x="-210" y="410" />
+              <mxPoint x="-140" y="400" />
+              <mxPoint x="-80" y="390" />
+            </Array>
+            <mxPoint x="-470" y="440" as="sourcePoint" />
+            <mxPoint x="-400" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MLB6voH0iKMMfyHiUAjP-5" parent="1" style="points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.user;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="390" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="MLB6voH0iKMMfyHiUAjP-6" parent="1" style="points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.user;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="-530" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="MLB6voH0iKMMfyHiUAjP-7" parent="1" style="points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.user;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="389.99" y="281" as="geometry" />
+        </mxCell>
+        <mxCell id="MLB6voH0iKMMfyHiUAjP-8" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Secure_System_128x128.png" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="382" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="VraGmIlgUjduvfZ40t9c-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="98" width="140" x="-340" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="VraGmIlgUjduvfZ40t9c-2" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;b&gt;Registro de usuario&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;1&quot;&gt;Para entrar al sistena, primero se debe de crear una cuenta si el usuario no posee una ya registrada.&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="140" x="-340" y="191" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
